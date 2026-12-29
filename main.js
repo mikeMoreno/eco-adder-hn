@@ -91,7 +91,6 @@ async function main() {
                 body: JSON.stringify(payload),
             });
 
-            console.log(response);
             if (response.ok) {
                 showInfoMessage("Item added");
             } else {
