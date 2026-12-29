@@ -33,7 +33,15 @@ async function main() {
 
     const items = document.querySelectorAll(".subline");
 
-    items.forEach((item) => {
+    for (let i = 0; i < items.length; i++) {
+        const item = items[i];
+
+        const btnAddToEco = item.querySelector('[data-name="addToEco"]');
+
+        if (btnAddToEco) {
+            // If one as an Eco Adder button, they probably all do.
+            break;
+        }
 
         const link = document.createElement("a");
         link.href = "#";
@@ -41,8 +49,7 @@ async function main() {
         link.dataset.name = "addToEco";
 
         item.append(" | ", link);
-    });
-
+    }
 
     document.addEventListener("click", async (event) => {
 
