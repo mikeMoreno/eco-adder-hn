@@ -1,0 +1,12 @@
+{
+  "name": "eco-adder-hn",
+  "version": "1.0.0",
+  "description": "",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "author": "Michael Moreno",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
