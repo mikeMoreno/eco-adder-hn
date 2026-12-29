@@ -102,9 +102,7 @@ async function main() {
         } catch (error) {
             showErrorMessage(`Couldn't add item: ${error}`);
         }
-
     });
-
 }
 
 function addCssForToastify(document) {
