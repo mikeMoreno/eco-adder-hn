@@ -66,6 +66,7 @@ async function main() {
         event.preventDefault();
 
         const postInfo = link.parentElement.parentElement.parentElement.previousElementSibling;
+        const commentLink = link.previousElementSibling;
 
         if (!postInfo) {
             console.error("Problem getting article element");
@@ -82,9 +83,15 @@ async function main() {
             return;
         }
 
+        if (!commentLink) {
+            console.error("Problem getting comment link");
+
+            return;
+        }
+
         const payload = {
             subject: firstLink.textContent.trim(),
-            link: firstLink.href.trim(),
+            link: commentLink.href.trim(),
             listName: ListName,
         };
 
