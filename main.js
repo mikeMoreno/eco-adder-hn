@@ -48,7 +48,8 @@ async function main() {
         link.textContent = "Add to Eco";
         link.dataset.name = "addToEco";
 
-        item.append(" | ", link);
+        item.insertBefore(link, item.lastElementChild);
+        item.lastElementChild.before(" | ", item.lastElementChild);
     }
 
     document.addEventListener("click", async (event) => {
